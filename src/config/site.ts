@@ -8,7 +8,7 @@ export const SITE = {
 
   author: {
     name: "Angel DM",
-    url: "https://iangeldm.com",
+    url: "https://angeldm.dev",
     github: "https://github.com/iangeldm",
     twitterHandle: "@iangeldm"
   },
