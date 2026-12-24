@@ -7,7 +7,7 @@ export async function POST(req: Request) {
 
   try {
     const result = streamText({
-      model: openai("gpt-3.5-turbo"),
+      model: openai("gpt-5.4-nano"),
       messages: await convertToModelMessages(messages)
     })
 

@@ -6,6 +6,14 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y l
 
 ## [Unreleased]
 
+### Changed
+
+- Modelo `gpt-5.4-nano` en lugar de `gpt-3.5-turbo`, que está obsoleto.
+- El chat vive en `src/features/chat/`; identidad y SEO en `src/config/site.ts` (`SITE`), en lugar de los datos de plantilla.
+- README con la estructura común de todos los proyectos: logo, insignias, enlaces, qué es, stack, instalación, documentación, apoyo, licencia y autor.
+- CI con las acciones fijadas por SHA; plantillas de issues y de PR.
+- Dependencias a su última versión exacta. TypeScript sigue en 6.0 porque `typescript-eslint` aún no admite la 7.
+
 ## [0.2.0] — 2026-11-09
 
 Actualización a Node.js 26 (LTS), dependencias exactas y migración del stack de IA y de estilos.

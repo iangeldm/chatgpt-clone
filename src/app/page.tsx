@@ -1,4 +1,4 @@
-import { ChatForm } from "@/components"
+import { ChatForm } from "@/features/chat/components"
 
 export default function Home() {
   return (
